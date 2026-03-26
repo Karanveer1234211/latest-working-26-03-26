@@ -1,0 +1,10 @@
+{
+  "5d_cls": {
+    "n_oos": 108511,
+    "brier_pseudo": 0.24256855101677485,
+    "spearman_ic_5d_adj": 0.13501431948204562,
+    "spearman_ic_pvalue": 0.0,
+    "ev_target": "cc",
+    "embargo_days": 5
+  }
+}
